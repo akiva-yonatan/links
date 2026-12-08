@@ -18,7 +18,9 @@ All content lives in ONE block at the top of `index.html`, between
     its `kicker` is the small gold line above the title
   - `sub: true` indents a link under the card above it with a connector line (e.g. Chatan classes)
   - icons: mikdash (Beit Hamikdash), chuppah, home, compass, group, snow, torah, book, flame, wind, heart, shield, rings, hills, mic, play,
-    calendar, mail, whatsapp, instagram, linkedin, link
+    calendar, mail, whatsapp, spotify, instagram, linkedin, link
+  - `form: "newsletter"` turns the card into the sign-up form (first name + email); its Mailchimp
+    action URL goes in `NEWSLETTER.mailchimp` in the same block. Until that is set, the form says sign-ups open soon.
 - `SOCIALS` — the round icon buttons under the name
 
 Do not touch the CSS or rendering script for routine link changes.
