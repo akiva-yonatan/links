@@ -596,7 +596,7 @@ document.getElementById("sections").innerHTML = SECTIONS.map(sec => `
     hidden("u", u); hidden("id", id); hidden("b_" + u + "_" + id, "");
     const btn = form.querySelector(".nl-submit"); btn.disabled = true;
     msg.className = "nl-msg"; msg.textContent = "One moment...";
-    const timer = setTimeout(() => { frame.onload = null; btn.disabled = false; msg.className = "nl-msg err"; msg.textContent = "Couldn't reach the server — please try again."; }, 15000);
+    const timer = setTimeout(() => { frame.onload = null; btn.disabled = false; msg.className = "nl-msg err"; msg.textContent = "Couldn't reach the server, please try again"; }, 15000);
     frame.onload = () => { clearTimeout(timer); frame.onload = null; msg.textContent = ""; box.classList.add("done"); };
     form.submit();
   });
