@@ -16,7 +16,7 @@ All content lives in ONE block at the top of `index.html`, between
   - `style: "brand"` is the dark-gold Building Bayit Ne'eman card (the umbrella for all couples' work);
     its `kicker` is the small gold line above the title
   - `sub: true` indents a link under the card above it with a connector line (e.g. Chatan classes)
-  - icons: chuppah, home, compass, group, snow, torah, book, flame, wind, heart, shield, rings, hills, mic, play,
+  - icons: mikdash (Beit Hamikdash), chuppah, home, compass, group, snow, torah, book, flame, wind, heart, shield, rings, hills, mic, play,
     calendar, mail, whatsapp, instagram, linkedin, link
 - `SOCIALS` — the round icon buttons under the name
 
