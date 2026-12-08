@@ -13,7 +13,7 @@ All content lives in ONE block at the top of `index.html`, between
 - `SECTIONS` — headed groups of links. Each link: `{ label, note, url, icon, featured }`
   - `note` is the small italic line under the label (optional)
   - `featured: true` makes it the highlighted gold card (use for one link at most)
-  - icons: torah, book, flame, wind, heart, shield, rings, hills, mic, play,
+  - icons: home, torah, book, flame, wind, heart, shield, rings, hills, mic, play,
     calendar, mail, whatsapp, instagram, linkedin, link
 - `SOCIALS` — the round icon buttons under the name
 
