@@ -1,0 +1,34 @@
+# links.akivajonathan.com
+
+Link-in-bio page for Rabbi Akiva Jonathan (Instagram @akiva.jonathan).
+Hosted on GitHub Pages from the `main` branch; the custom domain is set by `CNAME`
+and DNS lives at Cloudflare. Every push to `main` goes live in about a minute.
+
+## How to update links
+
+All content lives in ONE block at the top of `index.html`, between
+`LINKS — edit this block` and `end of editable block`:
+
+- `PROFILE` — name, Hebrew name, tagline, location, photo path
+- `SECTIONS` — headed groups of links. Each link: `{ label, note, url, icon, featured }`
+  - `note` is the small italic line under the label (optional)
+  - `featured: true` makes it the highlighted gold card (use for one link at most)
+  - icons: torah, book, flame, wind, heart, shield, rings, hills, mic, play,
+    calendar, mail, whatsapp, instagram, link
+- `SOCIALS` — the round icon buttons under the name
+
+Do not touch the CSS or rendering script for routine link changes.
+
+## Workflow when asked to change links
+
+1. `git pull`
+2. Edit only the editable block in `index.html` (keep valid JS: commas, quotes).
+3. Sanity check: `python3 -c "import re;s=open('index.html').read();print('ok' if s.count('{')==s.count('}') else 'brace mismatch')"`
+4. Commit with a plain message describing the change (e.g. "Add Pesach class link") and `git push`.
+5. Tell the user it will be live at https://links.akivajonathan.com within a minute or two.
+
+Photos go in `img/`, resized to ~640px JPEG.
+
+Style: earthy and masculine — ink #141210 background, cream #F7F2EA text,
+gold #B8901E / #D4AA44 accents, fire #8B3A1A, earth #6B5B47.
+Fonts: Cormorant Garamond (headings), EB Garamond (body), Frank Ruhl Libre (Hebrew).
