@@ -1,6 +1,6 @@
 # links.akivajonathan.com
 
-Link-in-bio page for Rabbi Akiva Jonathan (Instagram @akiva.jonathan).
+Link-in-bio page for Rabbi Akiva Yonatan (Instagram @akiva.jonathan).
 Hosted on GitHub Pages from the `main` branch; the custom domain is set by `CNAME`
 and DNS lives at Cloudflare. Every push to `main` goes live in about a minute.
 
@@ -14,7 +14,7 @@ All content lives in ONE block at the top of `index.html`, between
   - `note` is the small italic line under the label (optional)
   - `featured: true` makes it the highlighted gold card (use for one link at most)
   - icons: torah, book, flame, wind, heart, shield, rings, hills, mic, play,
-    calendar, mail, whatsapp, instagram, link
+    calendar, mail, whatsapp, instagram, linkedin, link
 - `SOCIALS` — the round icon buttons under the name
 
 Do not touch the CSS or rendering script for routine link changes.
