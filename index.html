@@ -597,9 +597,13 @@ document.getElementById("sections").innerHTML = SECTIONS.map(sec => `
     const u = target.searchParams.get("u"), id = target.searchParams.get("id");
     hidden("u", u); hidden("id", id); hidden("b_" + u + "_" + id, "");
     const btn = form.querySelector(".nl-submit"); btn.disabled = true;
+    if (!navigator.onLine) { btn.disabled = false; msg.className = "nl-msg err"; msg.textContent = "Couldn't reach the server, please try again"; return; }
     msg.className = "nl-msg"; msg.textContent = "One moment...";
-    const timer = setTimeout(() => { frame.onload = null; btn.disabled = false; msg.className = "nl-msg err"; msg.textContent = "Couldn't reach the server, please try again"; }, 15000);
-    frame.onload = () => { clearTimeout(timer); frame.onload = null; msg.textContent = ""; box.classList.add("done"); };
+    /* Mailchimp records the sign-up but often refuses to show its reply inside a frame, so some
+       browsers never report it as loaded. Don't wait on it: finish on load or after 3 seconds. */
+    const finish = () => { clearTimeout(timer); frame.onload = null; msg.textContent = ""; box.classList.add("done"); };
+    const timer = setTimeout(finish, 3000);
+    frame.onload = finish;
     form.submit();
   });
 })();
