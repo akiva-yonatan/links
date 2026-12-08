@@ -16,7 +16,7 @@ All content lives in ONE block at the top of `index.html`, between
   - `style: "brand"` is the dark-gold Building Bayit Ne'eman card (the umbrella for all couples' work);
     its `kicker` is the small gold line above the title
   - `sub: true` indents a link under the card above it with a connector line (e.g. Chatan classes)
-  - icons: home, compass, group, snow, torah, book, flame, wind, heart, shield, rings, hills, mic, play,
+  - icons: chuppah, home, compass, group, snow, torah, book, flame, wind, heart, shield, rings, hills, mic, play,
     calendar, mail, whatsapp, instagram, linkedin, link
 - `SOCIALS` — the round icon buttons under the name
 
@@ -37,3 +37,5 @@ The profile photo is embedded in the `<img id="photo">` tag as a base64 data URI
 Style: earthy and masculine — ink #141210 background, cream #F7F2EA text,
 gold #B8901E / #D4AA44 accents, fire #8B3A1A, earth #6B5B47.
 Fonts: Cormorant Garamond (headings), EB Garamond (body), Frank Ruhl Libre (Hebrew).
+
+Don't use the `rings` icon for marriage content: two rings suggest a ring exchange, which isn't Orthodox practice. Use `chuppah`.
