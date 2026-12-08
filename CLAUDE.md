@@ -1,6 +1,7 @@
 # links.akivayonatan.com
 
 Link-in-bio page for Rabbi Akiva Yonatan (Instagram @akiva.yonatan).
+Repo: https://github.com/akiva-yonatan/links (GitHub account akiva-yonatan).
 Hosted on GitHub Pages from the `main` branch; the custom domain is set by `CNAME`
 and DNS lives at Cloudflare. Every push to `main` goes live in about a minute.
 
@@ -24,6 +25,8 @@ Do not touch the CSS or rendering script for routine link changes.
 
 ## Workflow when asked to change links
 
+0. If there is no local copy: `~/.local/bin/gh repo clone akiva-yonatan/links` (the GitHub CLI
+   lives at `~/.local/bin/gh`, already signed in as akiva-yonatan).
 1. `git pull`
 2. Edit only the editable block in `index.html` (keep valid JS: commas, quotes).
 3. Sanity check: `python3 -c "import re;s=open('index.html').read();print('ok' if s.count('{')==s.count('}') else 'brace mismatch')"`
