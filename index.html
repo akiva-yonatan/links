@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Akiva Yonatan</title>
 <meta name="description" content="Rabbi Akiva Yonatan — breathwork, men's &amp; couples' work, chatan classes, ice bath and sauna in Samaria, Israel.">
@@ -76,7 +77,7 @@ const SOCIALS = [
 const NEWSLETTER = {
   mailchimp: "https://akivayonatan.us7.list-manage.com/subscribe/post?u=63ca3f8c7f5821a1ec41c0602&id=e2c1421528",
   button: "Subscribe",
-  thanks: "Almost there — finish signing up in the Mailchimp tab that just opened."
+  thanks: "Thank you — you're on the list."
 };
 /* ======================= end of editable block ======================== */
 </script>
@@ -577,18 +578,27 @@ document.getElementById("sections").innerHTML = SECTIONS.map(sec => `
     if (!name) { msg.textContent = "Please add your first name."; return form.FNAME.focus(); }
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { msg.textContent = "Please check your email address."; return form.EMAIL.focus(); }
     if (!NEWSLETTER.mailchimp) { msg.textContent = "Sign-ups open very soon — thank you for your patience."; return; }
-    /* Mailchimp no longer answers background (JSONP) sign-ups and this list uses a captcha,
-       so the form posts for real into a new tab, where Mailchimp confirms or asks "I'm not a robot". */
+    /* Mailchimp no longer answers background (JSONP) sign-ups, so the form posts for real
+       into a hidden frame: the visitor stays here and Mailchimp records the sign-up.
+       (Works because reCAPTCHA is off for this list; if it is ever turned on, sign-ups will fail.) */
     const target = new URL(NEWSLETTER.mailchimp);
+    let frame = document.getElementById("mc-frame");
+    if (!frame) {
+      frame = document.createElement("iframe");
+      frame.id = frame.name = "mc-frame"; frame.hidden = true; frame.title = "Newsletter sign-up";
+      document.body.appendChild(frame);
+    }
     form.action = target.origin + target.pathname;
-    form.method = "POST"; form.target = "_blank";
+    form.method = "POST"; form.target = "mc-frame";
     form.querySelectorAll("input[type=hidden]").forEach(i => i.remove());
     const hidden = (n, v) => { const i = document.createElement("input"); i.type = "hidden"; i.name = n; i.value = v; form.appendChild(i); };
     const u = target.searchParams.get("u"), id = target.searchParams.get("id");
     hidden("u", u); hidden("id", id); hidden("b_" + u + "_" + id, "");
-    msg.textContent = "";
+    const btn = form.querySelector(".nl-submit"); btn.disabled = true;
+    msg.className = "nl-msg"; msg.textContent = "One moment…";
+    const timer = setTimeout(() => { frame.onload = null; btn.disabled = false; msg.className = "nl-msg err"; msg.textContent = "Couldn't reach the server — please try again."; }, 15000);
+    frame.onload = () => { clearTimeout(timer); frame.onload = null; msg.textContent = ""; box.classList.add("done"); };
     form.submit();
-    box.classList.add("done");
   });
 })();
 </script>
