@@ -44,3 +44,11 @@ gold #B8901E / #D4AA44 accents, fire #8B3A1A, earth #6B5B47.
 Fonts: Cormorant Garamond (headings), EB Garamond (body), Frank Ruhl Libre (Hebrew).
 
 Don't use the `rings` icon for marriage content: two rings suggest a ring exchange, which isn't Orthodox practice. Use `chuppah`.
+
+## Favorite products page
+
+`products.html` ("My favorite products", linked from Start here) lists affiliate picks in accordion
+categories. Edit only its `CATEGORIES` block: `{ title, icon, items: [ { label, note, url } ] }`.
+Keep the user's full Amazon links (they carry the `tag=akivayonatan-20` affiliate tag) and keep the
+"As an Amazon Associate I earn from qualifying purchases." line, which Amazon requires.
+Amazon pages can't be fetched from here, so ask the user for product names when a link has only a code.

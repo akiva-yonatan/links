@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>My favorite products · Akiva Yonatan</title>
+<meta name="description" content="Products and books Rabbi Akiva Yonatan uses and recommends.">
+<meta name="theme-color" content="#141210">
+<meta property="og:title" content="My favorite products · Akiva Yonatan">
+<meta property="og:description" content="Products and books I use and recommend">
+<meta property="og:image" content="https://links.akivayonatan.com/img/akiva.jpg">
+<meta property="og:url" content="https://links.akivayonatan.com/products.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23141210'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='Georgia,serif' font-size='34' fill='%23D4AA44'%3EAY%3C/text%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Frank+Ruhl+Libre:wght@400;500&display=swap" rel="stylesheet">
+
+<script>
+/* ==========================================================================
+   LINKS — edit this block to change what appears on the page.
+   Each section has a title and a list of links.
+   A link: { label, note (optional small line), url, icon, featured (optional) }
+   Icons available: mikdash, chuppah, home, compass, group, snow, torah, flame, wind, shield, rings, hills, mic, play,
+                    calendar, mail, whatsapp, spotify, heart, book, link
+   ========================================================================== */
+const PROFILE = {
+  name: "Akiva Yonatan",
+  hebrew: "עקיבא יונתן",
+  tagline: "Breathwork, men's & couples' work",
+  location: "Samaria, Israel"
+};
+
+const SECTIONS = [
+  {
+    title: "Start here",
+    links: [
+      { label: "Subscribe to my newsletter", note: "Teachings and updates · no spam", icon: "mail", featured: true, form: "newsletter" },
+      { label: "Book a 1:1 conversation", note: "Free 30-minute introduction call", url: "https://cal.com/akiva.yonatan/free-30-minute-introduction-call", icon: "calendar" }
+    ]
+  },
+  {
+    title: "Couples' work",
+    links: [
+      { label: "Building Bayit Ne'eman", kicker: "Our couples container", note: "Couples' work with Rachel and Akiva", url: "https://buildingbayitneeman.com/", icon: "mikdash", style: "brand" },
+      { label: "Chatan classes", note: "My marriage preparation program", url: "https://buildingbayitneeman.com/chatan-classes", icon: "chuppah", sub: true }
+    ]
+  },
+  {
+    title: "Men's work",
+    links: [
+      { label: "Men's life coaching", note: "1:1 coaching for purpose and direction", url: "https://cal.com/akiva.yonatan/life-coaching", icon: "compass" },
+      { label: "Men's circles", note: "Brotherhood, honesty and strength", url: "https://chat.whatsapp.com/HKmT3Akgja82QdY5qdneYk?mode=gi_t", icon: "flame" }
+    ]
+  },
+  {
+    title: "Breathwork, ice & sauna",
+    links: [
+      { label: "Individual breathwork session", note: "Schedule a 1:1 session", url: "https://cal.com/akiva.yonatan/individual-breathwork", icon: "wind" },
+      { label: "Group breathwork session", note: "Schedule a group or join one", url: "https://cal.com/akiva.yonatan/group-breathwork", icon: "group" },
+      { label: "Ice bath & sauna", note: "Visit us in the hills of Samaria", url: "https://cal.com/akiva.yonatan/ice-bath-sauna", icon: "snow" }
+    ]
+  }
+];
+
+const SOCIALS = [
+  { label: "Instagram", url: "https://instagram.com/akiva.yonatan", icon: "instagram" },
+  { label: "LinkedIn", url: "https://www.linkedin.com/in/akivavankoningsveld", icon: "linkedin" },
+  { label: "Spotify playlist", url: "https://open.spotify.com/playlist/1032ZOoe48bCNjeFaW3CzM?si=d69413f548314769", icon: "spotify" },
+  { label: "Email", url: "mailto:hello@akivayonatan.com", icon: "mail" }
+];
+
+/* Newsletter form (the card with form: "newsletter").
+   mailchimp: paste the "action" URL from Mailchimp → Audience → Signup forms → Embedded form,
+   e.g. "https://xxxx.us21.list-manage.com/subscribe/post?u=...&id=..."  */
+const NEWSLETTER = {
+  mailchimp: "https://akivayonatan.us7.list-manage.com/subscribe/post?u=63ca3f8c7f5821a1ec41c0602&id=e2c1421528",
+  button: "Subscribe",
+  thanks: "You're on the list!"
+};
+/* ======================= end of editable block ======================== */
+</script>
+
+<style>
+:root {
+  --ink: #141210;
+  --ink-80: #1E1B18;
+  --ink-70: #2A2622;
+  --earth: #6B5B47;
+  --stone: #C2B8A8;
+  --cream: #F7F2EA;
+  --cream-dim: #CFC6B8;
+  --gold: #B8901E;
+  --gold-light: #D4AA44;
+  --gold-pale: #F0DFA0;
+  --fire: #8B3A1A;
+  --fire-light: #C46030;
+  --line: rgba(212, 170, 68, 0.18);
+  --card: rgba(247, 242, 234, 0.035);
+  --card-hover: rgba(247, 242, 234, 0.07);
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  min-height: 100vh;
+  background: var(--ink);
+  color: var(--cream);
+  font-family: "EB Garamond", Georgia, serif;
+  font-size: 17px;
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+  font-variant-numeric: lining-nums;
+  overflow-x: hidden;
+}
+/* warm glow + grain */
+body::before {
+  content: "";
+  position: fixed; inset: 0;
+  background:
+    radial-gradient(120% 60% at 50% -10%, rgba(184,144,30,0.22), transparent 60%),
+    radial-gradient(80% 50% at 100% 100%, rgba(139,58,26,0.18), transparent 70%),
+    radial-gradient(70% 40% at 0% 80%, rgba(107,91,71,0.25), transparent 70%);
+  pointer-events: none; z-index: 0;
+}
+body::after {
+  content: "";
+  position: fixed; inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 .95 0 0 0 0 .85 0 0 0 .06 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  pointer-events: none; z-index: 0; opacity: .9;
+}
+
+.hills {
+  position: fixed; left: 0; right: 0; bottom: 0;
+  width: 100%; height: 38vh; min-height: 220px;
+  z-index: 0; pointer-events: none;
+}
+
+main {
+  position: relative; z-index: 1;
+  max-width: 520px;
+  margin: 0 auto;
+  padding: 56px 16px 72px;
+}
+
+
+/* ---------- products page ---------- */
+.back {
+  display: inline-flex; align-items: center; gap: 8px;
+  color: var(--stone); text-decoration: none;
+  font-size: 15px; font-style: italic;
+  padding: 6px 12px 6px 8px; margin-left: -8px;
+  border-radius: 20px;
+  transition: color .2s, background .2s;
+  animation: rise .5s cubic-bezier(.2,.7,.2,1) backwards;
+}
+.back svg { width: 16px; height: 16px; transition: transform .25s; }
+.back:hover { color: var(--gold-pale); background: var(--card); }
+.back:hover svg { transform: translateX(-3px); }
+header { text-align: center; margin: 18px 0 30px; animation: rise .6s .05s cubic-bezier(.2,.7,.2,1) backwards; }
+.mini {
+  width: 64px; height: 64px; margin: 0 auto 16px;
+  border-radius: 50%; padding: 2px;
+  background: conic-gradient(from 200deg, var(--gold-light), var(--fire-light), var(--earth), var(--gold-light));
+}
+.mini img { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; border: 2px solid var(--ink); display: block; }
+.kicker { font-size: 12px; letter-spacing: .2em; text-transform: uppercase; color: var(--gold-light); }
+h1 { font-family: "Cormorant Garamond", serif; font-weight: 500; font-size: 40px; line-height: 1.1; margin-top: 6px; }
+.intro { margin-top: 8px; font-style: italic; color: var(--stone); }
+
+.cat {
+  margin-bottom: 12px;
+  border-radius: 6px;
+  border: 1px solid var(--line);
+  background: var(--card);
+  backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
+  overflow: hidden;
+  transition: border-color .35s, box-shadow .35s, background .35s;
+  animation: rise .6s cubic-bezier(.2,.7,.2,1) backwards;
+}
+.cat.open { border-color: rgba(212,170,68,.55); background: linear-gradient(160deg, rgba(184,144,30,.12), rgba(139,58,26,.1)); box-shadow: 0 0 34px -14px rgba(212,170,68,.5); }
+.cat-head {
+  width: 100%; display: flex; align-items: center; gap: 16px;
+  padding: 16px 18px;
+  background: none; border: 0; color: var(--cream);
+  font: inherit; text-align: left; cursor: pointer;
+}
+.cat-head:hover { background: rgba(247,242,234,.03); }
+.cat-head:focus-visible { outline: 1px solid var(--gold-light); outline-offset: -1px; }
+.cat-head .icon {
+  flex: none; width: 46px; height: 46px; display: grid; place-items: center;
+  border-radius: 50%;
+  background: rgba(184,144,30,.1); border: 1px solid rgba(184,144,30,.28);
+  color: var(--gold-light);
+  transition: background .35s, color .35s;
+}
+.cat.open .cat-head .icon { background: var(--gold); color: var(--ink); border-color: var(--gold-light); }
+.cat-head .icon svg { width: 22px; height: 22px; }
+.cat-head .text { flex: 1; min-width: 0; }
+.cat-head .label { font-family: "Cormorant Garamond", serif; font-weight: 600; font-size: 23px; line-height: 1.15; display: block; }
+.cat-head .count { font-size: 14.5px; font-style: italic; color: var(--stone); }
+.cat-head .chev { flex: none; color: var(--earth); transition: transform .45s cubic-bezier(.2,.7,.2,1), color .3s; }
+.cat-head .chev svg { width: 18px; height: 18px; display: block; }
+.cat.open .cat-head .chev { transform: rotate(180deg); color: var(--gold-light); }
+
+.cat-panel { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .55s cubic-bezier(.2,.7,.2,1); }
+.cat.open .cat-panel { grid-template-rows: 1fr; }
+.cat-inner { overflow: hidden; }
+.items { padding: 0 12px 12px; display: grid; gap: 8px; }
+.item {
+  display: flex; align-items: center; gap: 12px;
+  padding: 12px 14px;
+  border-radius: 5px;
+  border: 1px solid rgba(212,170,68,.16);
+  background: rgba(20,18,16,.45);
+  color: var(--cream); text-decoration: none;
+  opacity: 0; transform: translateY(8px);
+  transition: opacity .4s, transform .5s cubic-bezier(.2,.7,.2,1), border-color .25s, background .25s;
+}
+.cat.open .item { opacity: 1; transform: none; }
+.item:hover, .item:focus-visible { border-color: rgba(212,170,68,.55); background: rgba(20,18,16,.7); outline: none; }
+.item .num { flex: none; width: 22px; font-family: "Cormorant Garamond", serif; font-size: 18px; color: var(--gold); text-align: center; }
+.item .text { flex: 1; min-width: 0; }
+.item .label { font-family: "Cormorant Garamond", serif; font-weight: 600; font-size: 19px; line-height: 1.2; display: block; }
+.item .note { font-size: 14px; color: var(--stone); font-style: italic; }
+.item .arrow { flex: none; color: var(--earth); transition: color .25s, transform .25s; }
+.item .arrow svg { width: 15px; height: 15px; display: block; }
+.item:hover .arrow { color: var(--gold-light); transform: translate(2px,-2px); }
+
+.disclosure { margin-top: 26px; text-align: center; font-size: 13.5px; font-style: italic; color: #8A7A64; }
+footer { margin-top: 36px; text-align: center; font-size: 13px; letter-spacing: .18em; text-transform: uppercase; color: #8A7A64; }
+footer a { color: inherit; text-decoration: none; }
+footer .bh { font-family: "Frank Ruhl Libre", serif; letter-spacing: 0; text-transform: none; }
+
+@keyframes rise { from { opacity: 0; transform: translateY(8px); } }
+@media (prefers-reduced-motion: reduce) {
+  .back, header, .cat { animation: none; }
+  .cat-panel, .item, .cat-head .chev { transition: none; }
+}
+@media (max-width: 380px) { h1 { font-size: 34px; } .cat-head { padding: 14px; gap: 12px; } }
+</style>
+</head>
+<body>
+
+<svg class="hills" viewBox="0 0 1200 400" preserveAspectRatio="none" aria-hidden="true">
+  <path d="M0 260 C 150 200, 260 230, 380 190 S 620 120, 760 180 S 1020 150, 1200 200 L1200 400 L0 400Z" fill="#1E1B18" opacity=".9"/>
+  <path d="M0 310 C 180 260, 320 300, 470 260 S 760 230, 900 270 S 1100 250, 1200 280 L1200 400 L0 400Z" fill="#2A2622" opacity=".75"/>
+  <path d="M0 350 C 200 320, 380 345, 560 320 S 880 310, 1040 335 S 1150 330, 1200 340 L1200 400 L0 400Z" fill="#3A2E22" opacity=".6"/>
+</svg>
+
+<main>
+  <a class="back" href="./"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Akiva Yonatan</a>
+
+  <header>
+    <div class="mini"><img src="img/akiva.jpg" alt="Akiva Yonatan"></div>
+    <div class="kicker">Things I use and trust</div>
+    <h1>My favorite products</h1>
+  </header>
+
+  <div id="cats"></div>
+
+  <p class="disclosure">As an Amazon Associate I earn from qualifying purchases.</p>
+  <footer><span class="bh">בס״ד</span> &nbsp;·&nbsp; <a href="./">Akiva Yonatan</a></footer>
+</main>
+
+<script>
+/* ==========================================================================
+   PRODUCTS — edit this block to change what appears on the page.
+   Each category: { title, icon, items: [ { label, note, url } ] }
+   Icons: leaf, book, snow, wind, flame, heart, home
+   ========================================================================== */
+const CATEGORIES = [
+  {
+    title: "Healthy living",
+    icon: "leaf",
+    items: [
+      { label: "Austin Air HealthMate Plus", note: "Air purifier", url: "https://www.amazon.com/Austin-Air-HealthMate-Purifier-Sandstone/dp/B0H915H7F5?crid=1ZTSDA9YNBXND&dib=eyJ2IjoiMSJ9.EcpBg2fCmE7fN_CbT_ywSTw2n3-JjwSTDdP2C0DH1mI.8aFNxuP-brE906PXPs4tX3cP1NHMV65mHGBjpoQQEy8&dib_tag=se&keywords=healthmate+plus&qid=1796759002&sprefix=healthmate+plu%2Caps%2C447&sr=8-1&linkCode=ll2&tag=akivayonatan-20&linkId=a5068f5ac9f1060a051c6c8ff4fcf0a1&language=en_US&gaOptInStatus=true&ref_=as_li_ss_tl" },
+      { label: "AquaTru Carafe", note: "Countertop water filter", url: "https://www.amazon.com/Countertop-Contaminants-Exclusive-Technology-Installation/dp/B0C36HFC5Q?dib=eyJ2IjoiMSJ9.lS4W878vmG6sChSwkQU_bfK0e4qI8PR84HnL0R9Z0uk6Tct2f26JpBEIAOyjodmVPEurHnnCSPJvIpDQxM4HPRJGMgR5G4QlUFU8hEXMfsqokiynZHeJASDYyaL57oacFLg2SRlvgFRcn8DM1sZI0r0HbquiVLhgyoG1mDetiFzkvwuubTj2QcvZ6DCyWttb.kU1txAF5mUXaT7ma5vHl1W1IAdHcFXTPlASW3NYS6vI&dib_tag=se&keywords=aquatru%2Bcarafe&qid=1796759480&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9waG9uZV9zZWFyY2hfYXRm&th=1&linkCode=ll2&tag=akivayonatan-20&linkId=8d7f1d1b7fdef3ae62a63c0ad914ce88&language=en_US&gaOptInStatus=true&ref_=as_li_ss_tl" },
+      { label: "Chemex Classic", note: "Pour-over glass coffeemaker", url: "https://www.amazon.com/Chemex-Classic-Pour-over-Glass-Coffeemaker/dp/B0000YWF5E?&linkCode=ll2&tag=akivayonatan-20&linkId=aa3dfe2cd7b36a0912f6d6616767cf29&language=en_US&gaOptInStatus=true&ref_=as_li_ss_tl" },
+      { label: "Gutology toothpaste", note: "Hydroxyapatite, fluoride-free · adult & kids", url: "https://www.amazon.com/gp/aw/d/B0GNS3TG9L?th=1&linkCode=ll2&tag=akivayonatan-20&linkId=472dc315971fb189e6872647b68098b4&language=en_US&gaOptInStatus=true&ref_=as_li_ss_tl" }
+    ]
+  },
+  {
+    title: "Books",
+    icon: "book",
+    items: [
+      { label: "Becoming One", note: "Rabbi Yitzchak Ginsburgh & Nir Menussi", url: "https://www.amazon.com/dp/9655320804?psc=1&linkCode=ll2&tag=akivayonatan-20&linkId=521af689fc770352fda34471827122d9&language=en_US&gaOptInStatus=true&ref_=as_li_ss_tl" },
+      { label: "The Wim Hof Method", note: "Wim Hof", url: "https://www.amazon.com/gp/aw/d/1649630204?psc=1&linkCode=ll2&tag=akivayonatan-20&linkId=4572a5105b9d67c0c1eec83ea643fac6&language=en_US&gaOptInStatus=true&ref_=as_li_ss_tl" },
+      { label: "Nafshi BiSheelati", note: "Halakhot of mental health", url: "https://www.amazon.com/Nafshi-BiSheelati-Halakhot-Mental-Health/dp/1592646573?crid=23Z7YDQPXKSVM&dib=eyJ2IjoiMSJ9.uDUo724DUyqY7d385K1qteqNec1ZWuv2JpQt4dK23Ea5Gf_CSeeFlxl6LCxRDA2wLEs2AcQLEYCZmLSmuW53-PLQYXWmMh9vgeiY8K9wnu0G6LHERLZ8HSwA4X7tn7LYcosU1sa4E34Y95LuEWEAcyteg_mtNpHaXtGZ0-rWiZdX-KtTl9-F8_u_XurKSBWeNOqSrtFksfBRw3t3YSsZ0Q.fc-Y6jnCc16pmp6gdTvQKcQxTz44LWiYwPM2ulrTgek&dib_tag=se&keywords=nafsi+rabbi&qid=1796760369&sprefix=nafsi+rabb%2Caps%2C300&sr=8-3&linkCode=ll2&tag=akivayonatan-20&linkId=e80f9af06e06ba62be58922d6b0c6207&language=en_US&gaOptInStatus=true&ref_=as_li_ss_tl" },
+      { label: "Born to Run", note: "Christopher McDougall", url: "https://www.amazon.com/Born-Run-Hidden-Superathletes-Greatest/dp/0307279189?crid=3V9A0R6RQ7MOL&dib=eyJ2IjoiMSJ9.wAHUfgi9ODEjY7G4DPJWVpqFZq80Ln9l36oXC9V284anXAOTygFlW4X5dlspRQflJuMGqN7LmO1gDOiGOxAvEeErEPmv0g74WYHagK7a9fivsmWQcbbLLn_8b4DIxumD_tK4D_3msEfmk1Fi4k6fNi4P47pJDr5XUj_Iw1RO4YbrOnLU5BCJktrAMbJeeLimISZT-fBKiqKV0fjicI3Dmw.mZ6JRdtsGTQvnA1CCbxFVYtjNU_7WZSniQ4yMKy9PQI&dib_tag=se&keywords=born+to+run&qid=1796760419&s=books&sprefix=born+to+ru%2Cstripbooks%2C331&sr=1-1&linkCode=ll2&tag=akivayonatan-20&linkId=33a5905221354893af93350b56d97d5c&language=en_US&gaOptInStatus=true&ref_=as_li_ss_tl" },
+      { label: "Simchat HaBayit U'Virchato", note: "Peninei Halakha · Rabbi Eliezer Melamed", url: "https://shop.yhb.org.il/en/product/simhat-ha-bayit-u-virkhato-en/" }
+    ]
+  },
+  {
+    title: "Ice bath & sauna",
+    icon: "snow",
+    items: [
+      { label: "Into the Depths", note: "The science and soul of the Wim Hof Method", url: "https://www.amazon.com/Into-Depths-Science-Soul-Method/dp/168364963X?crid=15E1C9N6IPBO8&dib=eyJ2IjoiMSJ9.duwg9tq28ZIUn6mHisfmYd16e_ADC1xCk4U6nR5uItDLMe0vo1FIoucvIkRU7qjMX5PSaJ_YuOFdHRuo23teDnhuosFsSUiOTEaSCKdvYseEzMlcPlX_ZjuTffYK45w4jGT9hckN7oATz9eJguvlXBqsbUNBotExASwAYjoo_KPlIcKEGKK-31W8qtvXxsv_xo_mM35x4sqOI_922ef60EFhIGcy4vRMK80zfe497dE.lKuotDQEcGNKfEVJmI1iJV1vz5U3i0dM6YR6JOz_0aA&dib_tag=se&keywords=wim+hof&qid=1796764265&sprefix=wim+hoff%2Caps%2C375&sr=8-3&linkCode=ll2&tag=akivayonatan-20&linkId=048d2b251fbbec603a9d6b44ca2e845e&language=en_US&gaOptInStatus=true&ref_=as_li_ss_tl" },
+      { label: "Viking sauna hat", note: "Handmade wool felt, with horns", url: "https://www.amazon.com/dp/B0CLKS9G5S?clientRefMarker=pd_bap_m_grid_rp_cbr2_0_1_ec_gf&heartsTeamIdentifier=buyagain&psc=1&heartDisabled=false&linkCode=ll2&tag=akivayonatan-20&linkId=eb33be57d1e0ae1d0cdb264bdb23363b&language=en_US&gaOptInStatus=true&ref_=as_li_ss_tl" },
+      { label: "TREVIX ice block molds", note: "For the cold plunge · 4 × 4.5 lb", url: "https://www.amazon.com/gp/aw/d/B0DG7P8VCY?th=1&linkCode=ll2&tag=akivayonatan-20&linkId=a7869dd2f2e26153277588b250d94aca&language=en_US&gaOptInStatus=true&ref_=as_li_ss_tl" },
+      { label: "Cork yoga mat", note: "Portuguese cork, natural rubber base", url: "https://www.amazon.com/gp/aw/d/B0FJ7H9KLV?th=1&linkCode=ll2&tag=akivayonatan-20&linkId=02d90410590d64df4d2d0cc1fe9f34d7&language=en_US&gaOptInStatus=true&ref_=as_li_ss_tl" }
+    ]
+  }
+];
+/* ======================= end of editable block ======================== */
+
+const ICONS = {
+  leaf: '<path d="M5 19c0-8 5-14 15-15-.5 9.5-6 15-14 15"/><path d="M5 19c3-4 6-7 10-9"/>',
+  book: '<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19a2 2 0 0 1 2-2h13v4H6a2 2 0 0 1-2-2z"/>',
+  snow: '<path d="M12 2v20M3.3 7l17.4 10M3.3 17 20.7 7"/><path d="m9 4 3 2 3-2M9 20l3-2 3 2M4.5 10.5l3-1.2-.4-3.5M19.5 13.5l-3 1.2.4 3.5M4.5 13.5l3 1.2-.4 3.5M19.5 10.5l-3-1.2.4-3.5"/>',
+  wind: '<path d="M3 8h11a3 3 0 1 0-3-3"/><path d="M3 12h16a3 3 0 1 1-3 3"/><path d="M3 16h7"/>',
+  flame: '<path d="M12 22c4 0 7-2.8 7-7 0-4.5-4-6.5-4-11-3 2-4.5 4.5-4.5 7-1-1-1.5-2-1.5-3.5C6.5 9.5 5 12 5 15c0 4.2 3 7 7 7z"/>',
+  heart: '<path d="M12 20s-8-4.6-8-10.2A4.3 4.3 0 0 1 12 7a4.3 4.3 0 0 1 8 2.8C20 15.4 12 20 12 20z"/>',
+  home: '<path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/>'
+};
+const svg = (paths, w = 1.6) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${paths}</svg>`;
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+document.getElementById("cats").innerHTML = CATEGORIES.map((c, ci) => `
+  <div class="cat" style="animation-delay:${120 + ci * 80}ms">
+    <button class="cat-head" type="button" aria-expanded="false" aria-controls="cat-${ci}">
+      <span class="icon">${svg(ICONS[c.icon] || ICONS.heart)}</span>
+      <span class="text"><span class="label">${esc(c.title)}</span><span class="count">${c.items.length} ${c.items.length === 1 ? "pick" : "picks"}</span></span>
+      <span class="chev">${svg('<path d="m6 9 6 6 6-6"/>', 1.8)}</span>
+    </button>
+    <div class="cat-panel" id="cat-${ci}"><div class="cat-inner" inert>
+      <div class="items">
+        ${c.items.map((it, i) => `
+        <a class="item" href="${esc(it.url)}" target="_blank" rel="noopener sponsored" data-d="${60 + i * 50}ms">
+          <span class="num">${i + 1}</span>
+          <span class="text"><span class="label">${esc(it.label)}</span>${it.note ? `<span class="note">${esc(it.note)}</span>` : ""}</span>
+          <span class="arrow">${svg('<path d="M7 17 17 7M9 7h8v8"/>', 1.8)}</span>
+        </a>`).join("")}
+      </div>
+    </div></div>
+  </div>`).join("");
+
+document.querySelectorAll(".cat-head").forEach(btn => btn.addEventListener("click", () => {
+  const cat = btn.closest(".cat"), open = cat.classList.toggle("open");
+  btn.setAttribute("aria-expanded", open);
+  cat.querySelector(".cat-inner").inert = !open;
+  cat.querySelectorAll(".item").forEach(it => it.style.transitionDelay = open ? it.dataset.d : "0ms");
+}));
+</script>
+</body>
+</html>
