@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Akiva Yonatan</title>
-<meta name="description" content="Rabbi Akiva Yonatan — Torah learning, healing, breathwork, men's & couple's work, chatan classes and life in Samaria.">
+<meta name="description" content="Rabbi Akiva Yonatan — breathwork, men's &amp; couples' work, chatan classes, ice bath and sauna in Samaria, Israel.">
 <meta name="theme-color" content="#141210">
 <meta property="og:title" content="Akiva Yonatan">
-<meta property="og:description" content="Breathwork, men's & couple's work · Samaria, Israel">
+<meta property="og:description" content="Breathwork, men's &amp; couples' work · Samaria, Israel">
 <meta property="og:image" content="https://links.akivayonatan.com/img/akiva.jpg">
 <meta property="og:url" content="https://links.akivayonatan.com/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23141210'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='Georgia,serif' font-size='34' fill='%23D4AA44'%3EAJ%3C/text%3E%3C/svg%3E">
@@ -26,7 +26,7 @@
 const PROFILE = {
   name: "Akiva Yonatan",
   hebrew: "עקיבא יונתן",
-  tagline: "Breathwork, men's & couple's work",
+  tagline: "Breathwork, men's & couples' work",
   location: "Samaria, Israel"
 };
 
@@ -34,14 +34,14 @@ const SECTIONS = [
   {
     title: "Start here",
     links: [
-      { label: "Subscribe to my newsletter", note: "Teachings and updates in your inbox", url: "#", icon: "mail", featured: true },
-      { label: "Book a 1:1 conversation", note: "Coaching, guidance or learning", url: "#", icon: "calendar" }
+      { label: "Subscribe to my newsletter", note: "Teachings and updates · no spam", url: "#", icon: "mail", featured: true },
+      { label: "Book a 1:1 conversation", note: "Free 30-minute introduction call", url: "#", icon: "calendar" }
     ]
   },
   {
-    title: "Couple's work",
+    title: "Couples' work",
     links: [
-      { label: "Building Bayit Ne'eman", note: "Couples work with my wife and me", url: "#", icon: "home", style: "brand" },
+      { label: "Building Bayit Ne'eman", kicker: "Our couples container", note: "Couples' work with Rachel and Akiva", url: "#", icon: "home", style: "brand" },
       { label: "Chatan classes", note: "Our marriage preparation program", url: "#", icon: "rings", sub: true }
     ]
   },
@@ -281,7 +281,7 @@ section h2::after { content: ""; flex: 1; height: 1px; background: var(--line); 
 .link.featured .icon { background: var(--gold); color: var(--ink); border-color: var(--gold-light); }
 .link.featured:hover { background: linear-gradient(135deg, rgba(184,144,30,.32), rgba(139,58,26,.3)); }
 
-/* brand card: Building Bayit Ne'eman — the container for all couples work */
+/* brand card: Building Bayit Ne'eman — the container for all couples' work */
 .link.brand {
   position: relative;
   padding: 22px 20px;
@@ -435,7 +435,7 @@ document.getElementById("sections").innerHTML = SECTIONS.map(sec => `
       <a class="link${l.featured ? " featured" : ""}${l.style === "brand" ? " brand" : ""}${l.sub ? " sub" : ""}" href="${esc(l.url)}"${ext(l.url)} style="animation-delay:${(delay += 60)}ms">
         <span class="icon">${svg(l.icon)}</span>
         <span class="text">
-          ${l.style === "brand" ? `<span class="kicker">Our couples work</span>` : ""}<span class="label">${esc(l.label)}</span>
+          ${l.kicker ? `<span class="kicker">${esc(l.kicker)}</span>` : ""}<span class="label">${esc(l.label)}</span>
           ${l.note ? `<div class="note">${esc(l.note)}</div>` : ""}
         </span>
         <span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>

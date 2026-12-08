@@ -13,7 +13,8 @@ All content lives in ONE block at the top of `index.html`, between
 - `SECTIONS` — headed groups of links. Each link: `{ label, note, url, icon, featured }`
   - `note` is the small italic line under the label (optional)
   - `featured: true` makes it the highlighted gold card (use for one link at most)
-  - `style: "brand"` is the dark-gold Building Bayit Ne'eman card (the umbrella for all couples work)
+  - `style: "brand"` is the dark-gold Building Bayit Ne'eman card (the umbrella for all couples' work);
+    its `kicker` is the small gold line above the title
   - `sub: true` indents a link under the card above it with a connector line (e.g. Chatan classes)
   - icons: home, compass, group, snow, torah, book, flame, wind, heart, shield, rings, hills, mic, play,
     calendar, mail, whatsapp, instagram, linkedin, link
