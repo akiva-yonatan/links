@@ -76,7 +76,7 @@ const SOCIALS = [
 const NEWSLETTER = {
   mailchimp: "https://akivayonatan.us7.list-manage.com/subscribe/post?u=63ca3f8c7f5821a1ec41c0602&id=e2c1421528",
   button: "Subscribe",
-  thanks: "Thank you — you're on the list."
+  thanks: "Almost there — finish signing up in the Mailchimp tab that just opened."
 };
 /* ======================= end of editable block ======================== */
 </script>
@@ -558,7 +558,7 @@ document.getElementById("sections").innerHTML = SECTIONS.map(sec => `
       </a>`).join("")}
   </section>`).join("");
 
-/* newsletter open/close + Mailchimp submit (JSONP, so visitors stay on the page) */
+/* newsletter open/close + Mailchimp submit */
 (() => {
   const box = document.getElementById("newsletter");
   if (!box) return;
@@ -577,21 +577,18 @@ document.getElementById("sections").innerHTML = SECTIONS.map(sec => `
     if (!name) { msg.textContent = "Please add your first name."; return form.FNAME.focus(); }
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { msg.textContent = "Please check your email address."; return form.EMAIL.focus(); }
     if (!NEWSLETTER.mailchimp) { msg.textContent = "Sign-ups open very soon — thank you for your patience."; return; }
-    msg.className = "nl-msg"; msg.textContent = "One moment…";
-    const btn = form.querySelector(".nl-submit"); btn.disabled = true;
-    const cb = "mc" + Date.now();
-    const url = NEWSLETTER.mailchimp.replace("/post?", "/post-json?") +
-      "&FNAME=" + encodeURIComponent(name) + "&EMAIL=" + encodeURIComponent(email) + "&c=" + cb;
-    const tag = document.createElement("script");
-    const fail = (text) => { btn.disabled = false; msg.className = "nl-msg err"; msg.textContent = text; };
-    const timer = setTimeout(() => fail("Couldn't reach the server — please try again."), 12000);
-    window[cb] = (r) => {
-      clearTimeout(timer); delete window[cb]; tag.remove();
-      if (r.result === "success" || /already subscribed/i.test(r.msg)) { box.classList.add("done"); msg.textContent = ""; }
-      else fail(String(r.msg || "Something went wrong.").replace(/<[^>]*>/g, "").replace(/^\d+ - /, ""));
-    };
-    tag.onerror = () => { clearTimeout(timer); fail("Couldn't reach the server — please try again."); };
-    tag.src = url; document.body.appendChild(tag);
+    /* Mailchimp no longer answers background (JSONP) sign-ups and this list uses a captcha,
+       so the form posts for real into a new tab, where Mailchimp confirms or asks "I'm not a robot". */
+    const target = new URL(NEWSLETTER.mailchimp);
+    form.action = target.origin + target.pathname;
+    form.method = "POST"; form.target = "_blank";
+    form.querySelectorAll("input[type=hidden]").forEach(i => i.remove());
+    const hidden = (n, v) => { const i = document.createElement("input"); i.type = "hidden"; i.name = n; i.value = v; form.appendChild(i); };
+    const u = target.searchParams.get("u"), id = target.searchParams.get("id");
+    hidden("u", u); hidden("id", id); hidden("b_" + u + "_" + id, "");
+    msg.textContent = "";
+    form.submit();
+    box.classList.add("done");
   });
 })();
 </script>
