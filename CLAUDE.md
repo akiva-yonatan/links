@@ -9,11 +9,11 @@ and DNS lives at Cloudflare. Every push to `main` goes live in about a minute.
 All content lives in ONE block at the top of `index.html`, between
 `LINKS — edit this block` and `end of editable block`:
 
-- `PROFILE` — name, Hebrew name, tagline, location, photo path
+- `PROFILE` — name, Hebrew name, tagline, location
 - `SECTIONS` — headed groups of links. Each link: `{ label, note, url, icon, featured }`
   - `note` is the small italic line under the label (optional)
   - `featured: true` makes it the highlighted gold card (use for one link at most)
-  - icons: home, torah, book, flame, wind, heart, shield, rings, hills, mic, play,
+  - icons: home, compass, group, snow, torah, book, flame, wind, heart, shield, rings, hills, mic, play,
     calendar, mail, whatsapp, instagram, linkedin, link
 - `SOCIALS` — the round icon buttons under the name
 
@@ -27,7 +27,9 @@ Do not touch the CSS or rendering script for routine link changes.
 4. Commit with a plain message describing the change (e.g. "Add Pesach class link") and `git push`.
 5. Tell the user it will be live at https://links.akivayonatan.com within a minute or two.
 
-Photos go in `img/`, resized to ~640px JPEG.
+The profile photo is embedded in the `<img id="photo">` tag as a base64 data URI
+(320px JPEG) so it shows even when the file is opened directly. `img/akiva.jpg`
+(640px) is the social-share image. To change the photo, replace both.
 
 Style: earthy and masculine — ink #141210 background, cream #F7F2EA text,
 gold #B8901E / #D4AA44 accents, fire #8B3A1A, earth #6B5B47.
