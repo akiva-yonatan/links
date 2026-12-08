@@ -35,13 +35,13 @@ const SECTIONS = [
     title: "Start here",
     links: [
       { label: "Subscribe to my newsletter", note: "Teachings and updates · no spam", url: "#", icon: "mail", featured: true },
-      { label: "Book a 1:1 conversation", note: "Free 30-minute introduction call", url: "#", icon: "calendar" }
+      { label: "Book a 1:1 conversation", note: "Free 30-minute introduction call", url: "https://cal.com/akiva.yonatan/free-30-minute-introduction-call", icon: "calendar" }
     ]
   },
   {
     title: "Couples' work",
     links: [
-      { label: "Building Bayit Ne'eman", kicker: "Our couples container", note: "Couples' work with Rachel and Akiva", url: "#", icon: "mikdash", style: "brand" },
+      { label: "Building Bayit Ne'eman", kicker: "Our couples container", note: "Couples' work with Rachel and Akiva", url: "https://buildingbayitneeman.com/", icon: "mikdash", style: "brand" },
       { label: "Chatan classes", note: "My marriage preparation program", url: "#", icon: "chuppah", sub: true }
     ]
   },
@@ -64,9 +64,9 @@ const SECTIONS = [
 
 const SOCIALS = [
   { label: "Instagram", url: "https://instagram.com/akiva.yonatan", icon: "instagram" },
-  { label: "LinkedIn", url: "#", icon: "linkedin" },
-  { label: "WhatsApp", url: "#", icon: "whatsapp" },
-  { label: "Email", url: "#", icon: "mail" }
+  { label: "LinkedIn", url: "https://www.linkedin.com/in/akivavankoningsveld", icon: "linkedin" },
+  { label: "WhatsApp", url: "https://wa.me/972538470241", icon: "whatsapp" },
+  { label: "Email", url: "mailto:hello@akivayonatan.com", icon: "mail" }
 ];
 /* ======================= end of editable block ======================== */
 </script>
@@ -418,7 +418,7 @@ const ICONS = {
   linkedin: '<rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10.5V17M8 7.2v.1M12 17v-6.5M12 13.2c0-1.6 1-2.7 2.4-2.7s2.1 1 2.1 2.6V17"/>',
   link: '<path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/>'
 };
-const STROKE = { mikdash: 1.8 };
+const STROKE = { mikdash: 1.05 };  /* drawn larger (36px), so a thinner stroke matches the other icons' rendered line weight */
 const svg = (name) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="${STROKE[name] || 1.6}" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[name] || ICONS.link}</svg>`;
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const ext = (url) => /^https?:/.test(url) ? ' target="_blank" rel="noopener"' : '';
