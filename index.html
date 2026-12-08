@@ -39,12 +39,17 @@ const SECTIONS = [
     ]
   },
   {
-    title: "Men's & couple's work",
+    title: "Couple's work",
     links: [
-      { label: "Building Bayit Ne'eman", note: "Couples work with my wife and me", url: "#", icon: "home" },
-      { label: "Chatan classes", note: "Our marriage preparation program", url: "#", icon: "rings" },
+      { label: "Building Bayit Ne'eman", note: "Couples work with my wife and me", url: "#", icon: "home", style: "brand" },
+      { label: "Chatan classes", note: "Our marriage preparation program", url: "#", icon: "rings", sub: true }
+    ]
+  },
+  {
+    title: "Men's work",
+    links: [
       { label: "Men's life coaching", note: "1:1 coaching for purpose and direction", url: "#", icon: "compass" },
-      { label: "Men's circle", note: "Brotherhood, strength, honesty", url: "#", icon: "flame" }
+      { label: "Men's circles", note: "Brotherhood, strength, honesty", url: "#", icon: "flame" }
     ]
   },
   {
@@ -276,6 +281,45 @@ section h2::after { content: ""; flex: 1; height: 1px; background: var(--line); 
 .link.featured .icon { background: var(--gold); color: var(--ink); border-color: var(--gold-light); }
 .link.featured:hover { background: linear-gradient(135deg, rgba(184,144,30,.32), rgba(139,58,26,.3)); }
 
+/* brand card: Building Bayit Ne'eman — the container for all couples work */
+.link.brand {
+  position: relative;
+  padding: 22px 20px;
+  background: linear-gradient(160deg, #F7F2EA 0%, #EDE5D8 100%);
+  border: 1px solid var(--gold-light);
+  color: var(--ink);
+  box-shadow: 0 10px 30px -12px rgba(0,0,0,.6), inset 0 0 0 4px #F7F2EA, inset 0 0 0 5px rgba(139,108,20,.35);
+  margin-bottom: 0;
+}
+.link.brand:hover, .link.brand:focus-visible { background: linear-gradient(160deg, #FDFAF5 0%, #F0E7D9 100%); border-color: var(--gold); }
+.link.brand .icon { width: 50px; height: 50px; background: var(--ink); border-color: var(--gold); color: var(--gold-light); }
+.link.brand .icon svg { width: 24px; height: 24px; }
+.link.brand .kicker {
+  display: block;
+  font-size: 11px; letter-spacing: .18em; text-transform: uppercase;
+  color: #8B6C14; margin-bottom: 3px;
+}
+.link.brand .label { font-size: 25px; font-weight: 600; }
+.link.brand .note { color: var(--earth); }
+.link.brand .arrow { color: #8B6C14; }
+
+/* sub-link: hangs under the brand card */
+.link.sub {
+  position: relative;
+  margin-left: 34px;
+  margin-top: 14px;
+}
+.link.sub::before {
+  content: "";
+  position: absolute;
+  left: -22px; top: -15px;
+  width: 22px; height: calc(50% + 15px);
+  border-left: 1px solid var(--gold);
+  border-bottom: 1px solid var(--gold);
+  border-bottom-left-radius: 10px;
+  opacity: .7;
+}
+
 @keyframes rise { from { opacity: 0; transform: translateY(8px); } }
 @media (prefers-reduced-motion: reduce) {
   .link { animation: none; }
@@ -367,10 +411,10 @@ document.getElementById("sections").innerHTML = SECTIONS.map(sec => `
   <section>
     <h2>${esc(sec.title)}</h2>
     ${sec.links.map(l => `
-      <a class="link${l.featured ? " featured" : ""}" href="${esc(l.url)}"${ext(l.url)} style="animation-delay:${(delay += 60)}ms">
+      <a class="link${l.featured ? " featured" : ""}${l.style === "brand" ? " brand" : ""}${l.sub ? " sub" : ""}" href="${esc(l.url)}"${ext(l.url)} style="animation-delay:${(delay += 60)}ms">
         <span class="icon">${svg(l.icon)}</span>
         <span class="text">
-          <span class="label">${esc(l.label)}</span>
+          ${l.style === "brand" ? `<span class="kicker">Our couples work</span>` : ""}<span class="label">${esc(l.label)}</span>
           ${l.note ? `<div class="note">${esc(l.note)}</div>` : ""}
         </span>
         <span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
