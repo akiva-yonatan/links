@@ -1,6 +1,6 @@
-# links.akivajonathan.com
+# links.akivayonatan.com
 
-Link-in-bio page for Rabbi Akiva Yonatan (Instagram @akiva.jonathan).
+Link-in-bio page for Rabbi Akiva Yonatan (Instagram @akiva.yonatan).
 Hosted on GitHub Pages from the `main` branch; the custom domain is set by `CNAME`
 and DNS lives at Cloudflare. Every push to `main` goes live in about a minute.
 
@@ -25,7 +25,7 @@ Do not touch the CSS or rendering script for routine link changes.
 2. Edit only the editable block in `index.html` (keep valid JS: commas, quotes).
 3. Sanity check: `python3 -c "import re;s=open('index.html').read();print('ok' if s.count('{')==s.count('}') else 'brace mismatch')"`
 4. Commit with a plain message describing the change (e.g. "Add Pesach class link") and `git push`.
-5. Tell the user it will be live at https://links.akivajonathan.com within a minute or two.
+5. Tell the user it will be live at https://links.akivayonatan.com within a minute or two.
 
 Photos go in `img/`, resized to ~640px JPEG.
 
