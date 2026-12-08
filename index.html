@@ -77,7 +77,7 @@ const SOCIALS = [
 const NEWSLETTER = {
   mailchimp: "https://akivayonatan.us7.list-manage.com/subscribe/post?u=63ca3f8c7f5821a1ec41c0602&id=e2c1421528",
   button: "Subscribe",
-  thanks: "Thank you — you're on the list."
+  thanks: "You're on the list!"
 };
 /* ======================= end of editable block ======================== */
 </script>
@@ -575,8 +575,8 @@ document.getElementById("sections").innerHTML = SECTIONS.map(sec => `
     e.preventDefault();
     const name = form.FNAME.value.trim(), email = form.EMAIL.value.trim();
     msg.className = "nl-msg err";
-    if (!name) { msg.textContent = "Please add your first name."; return form.FNAME.focus(); }
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { msg.textContent = "Please check your email address."; return form.EMAIL.focus(); }
+    if (!name) { msg.textContent = "Please add your first name"; return form.FNAME.focus(); }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { msg.textContent = "Please check your email address"; return form.EMAIL.focus(); }
     if (!NEWSLETTER.mailchimp) { msg.textContent = "Sign-ups open very soon — thank you for your patience."; return; }
     /* Mailchimp no longer answers background (JSONP) sign-ups, so the form posts for real
        into a hidden frame: the visitor stays here and Mailchimp records the sign-up.
@@ -595,7 +595,7 @@ document.getElementById("sections").innerHTML = SECTIONS.map(sec => `
     const u = target.searchParams.get("u"), id = target.searchParams.get("id");
     hidden("u", u); hidden("id", id); hidden("b_" + u + "_" + id, "");
     const btn = form.querySelector(".nl-submit"); btn.disabled = true;
-    msg.className = "nl-msg"; msg.textContent = "One moment…";
+    msg.className = "nl-msg"; msg.textContent = "One moment...";
     const timer = setTimeout(() => { frame.onload = null; btn.disabled = false; msg.className = "nl-msg err"; msg.textContent = "Couldn't reach the server — please try again."; }, 15000);
     frame.onload = () => { clearTimeout(timer); frame.onload = null; msg.textContent = ""; box.classList.add("done"); };
     form.submit();
