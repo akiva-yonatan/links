@@ -285,23 +285,44 @@ section h2::after { content: ""; flex: 1; height: 1px; background: var(--line); 
 .link.brand {
   position: relative;
   padding: 22px 20px;
-  background: linear-gradient(160deg, #F7F2EA 0%, #EDE5D8 100%);
-  border: 1px solid var(--gold-light);
-  color: var(--ink);
-  box-shadow: 0 10px 30px -12px rgba(0,0,0,.6), inset 0 0 0 4px #F7F2EA, inset 0 0 0 5px rgba(139,108,20,.35);
+  border: 1.5px solid transparent;
+  background:
+    linear-gradient(160deg, #2E2410 0%, #1A1610 55%, #241A0E 100%) padding-box,
+    linear-gradient(135deg, #F0DFA0, #B8901E 35%, #6B4E0E 60%, #D4AA44 100%) border-box;
+  color: var(--cream);
+  box-shadow: 0 0 34px -10px rgba(212,170,68,.45), inset 0 1px 0 rgba(240,223,160,.15);
   margin-bottom: 0;
 }
-.link.brand:hover, .link.brand:focus-visible { background: linear-gradient(160deg, #FDFAF5 0%, #F0E7D9 100%); border-color: var(--gold); }
-.link.brand .icon { width: 50px; height: 50px; background: var(--ink); border-color: var(--gold); color: var(--gold-light); }
+.link.brand::after {
+  content: ""; position: absolute; inset: 5px;
+  border: 1px solid rgba(212,170,68,.28);
+  border-radius: 3px; pointer-events: none;
+}
+.link.brand:hover, .link.brand:focus-visible {
+  background:
+    linear-gradient(160deg, #3A2E14 0%, #1F1A12 55%, #2C2010 100%) padding-box,
+    linear-gradient(135deg, #F0DFA0, #D4AA44 35%, #8B6C14 60%, #F0DFA0 100%) border-box;
+  box-shadow: 0 0 44px -8px rgba(212,170,68,.6), inset 0 1px 0 rgba(240,223,160,.2);
+}
+.link.brand .icon {
+  width: 50px; height: 50px;
+  background: linear-gradient(145deg, #F0DFA0, #B8901E 60%, #8B6C14);
+  border: none; color: var(--ink);
+  box-shadow: 0 4px 14px -4px rgba(212,170,68,.6);
+}
 .link.brand .icon svg { width: 24px; height: 24px; }
 .link.brand .kicker {
   display: block;
-  font-size: 11px; letter-spacing: .18em; text-transform: uppercase;
-  color: #8B6C14; margin-bottom: 3px;
+  font-size: 11px; letter-spacing: .2em; text-transform: uppercase;
+  color: var(--gold-light); margin-bottom: 3px;
 }
-.link.brand .label { font-size: 25px; font-weight: 600; }
-.link.brand .note { color: var(--earth); }
-.link.brand .arrow { color: #8B6C14; }
+.link.brand .label {
+  font-size: 25px; font-weight: 600;
+  background: linear-gradient(180deg, #F7EBC4, #D4AA44);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.link.brand .note { color: var(--cream-dim); }
+.link.brand .arrow { color: var(--gold-light); }
 
 /* sub-link: hangs under the brand card */
 .link.sub {
