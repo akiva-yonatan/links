@@ -203,28 +203,16 @@ footer .bh { font-family: "Frank Ruhl Libre", serif; letter-spacing: 0; text-tra
 /* ==========================================================================
    PRODUCTS — edit this block to change what appears on the page.
    Each category: { title, icon, items: [ { label, note, url } ] }
-   Icons: torah, leaf, book, snow, wind, flame, heart, home
+   Icons: magen (Magen David), torah, leaf, book, snow, wind, flame, heart, home
    ========================================================================== */
 const CATEGORIES = [
   {
-    title: "Jewish spirituality",
-    icon: "torah",
+    title: "Avodat Hashem",
+    icon: "magen",
     items: [
       { label: "Lamenatzeach tallit", note: "Ptil Tekhelet · fine wool, stays on the shoulders", url: "https://www.tekhelet.com/product/lamenatzeach/" },
+      { label: "Elevation tallit bag", note: "Redemption Rococo", url: "https://elevationbags.com/bag/tallis" },
       { label: "Tefillin HaYovel", note: "Tefillin Beit El · 40+ halachic enhancements", url: "https://www.en.tefillin.co.il/our-tefillin-levels/product/420-tefillin-hayovel" }
-    ]
-  },
-  {
-    title: "Healthy living",
-    icon: "leaf",
-    items: [
-      { label: "Austin Air HealthMate Plus", note: "Air purifier", url: "https://www.amazon.com/Austin-Air-HealthMate-Purifier-Sandstone/dp/B0H915H7F5?crid=1ZTSDA9YNBXND&dib=eyJ2IjoiMSJ9.EcpBg2fCmE7fN_CbT_ywSTw2n3-JjwSTDdP2C0DH1mI.8aFNxuP-brE906PXPs4tX3cP1NHMV65mHGBjpoQQEy8&dib_tag=se&keywords=healthmate+plus&qid=1796759002&sprefix=healthmate+plu%2Caps%2C447&sr=8-1&linkCode=ll2&tag=akivayonatan-20&linkId=a5068f5ac9f1060a051c6c8ff4fcf0a1&language=en_US&gaOptInStatus=true&ref_=as_li_ss_tl" },
-      { label: "AquaTru Carafe", note: "Countertop water filter", url: "https://www.amazon.com/Countertop-Contaminants-Exclusive-Technology-Installation/dp/B0C36HFC5Q?dib=eyJ2IjoiMSJ9.lS4W878vmG6sChSwkQU_bfK0e4qI8PR84HnL0R9Z0uk6Tct2f26JpBEIAOyjodmVPEurHnnCSPJvIpDQxM4HPRJGMgR5G4QlUFU8hEXMfsqokiynZHeJASDYyaL57oacFLg2SRlvgFRcn8DM1sZI0r0HbquiVLhgyoG1mDetiFzkvwuubTj2QcvZ6DCyWttb.kU1txAF5mUXaT7ma5vHl1W1IAdHcFXTPlASW3NYS6vI&dib_tag=se&keywords=aquatru%2Bcarafe&qid=1796759480&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9waG9uZV9zZWFyY2hfYXRm&th=1&linkCode=ll2&tag=akivayonatan-20&linkId=8d7f1d1b7fdef3ae62a63c0ad914ce88&language=en_US&gaOptInStatus=true&ref_=as_li_ss_tl" },
-      { label: "Bath water filter", note: "For the tub faucet · removes chlorine & fluoride", url: "https://www.amazon.com/dp/B0D3X39378?th=1&linkCode=ll2&tag=akivayonatan-20&linkId=b2f2868da3feb4a4d80b2426772d38da&language=en_US&gaOptInStatus=true&ref_=as_li_ss_tl" },
-      { label: "WholeNaturals castile soap", note: "Unscented, palm-oil free · body, laundry, baby", url: "https://www.amazon.com/dp/B08Y9691J6?th=1&linkCode=ll2&tag=akivayonatan-20&linkId=fd32c2d0fa7f8d0aa1b93c466902c908&language=en_US&gaOptInStatus=true&ref_=as_li_ss_tl" },
-      { label: "Tom's of Maine deodorant", note: "Unscented, aluminum-free", url: "https://www.amazon.com/dp/B0CB1V1X5S?th=1&linkCode=ll2&tag=akivayonatan-20&linkId=d7009a1134c0371f639bf2072e36ce26&language=en_US&gaOptInStatus=true&ref_=as_li_ss_tl" },
-      { label: "Chemex Classic", note: "Pour-over glass coffeemaker", url: "https://www.amazon.com/Chemex-Classic-Pour-over-Glass-Coffeemaker/dp/B0000YWF5E?&linkCode=ll2&tag=akivayonatan-20&linkId=aa3dfe2cd7b36a0912f6d6616767cf29&language=en_US&gaOptInStatus=true&ref_=as_li_ss_tl" },
-      { label: "White sage smudge sticks", note: "6 pack · sustainably grown", url: "https://www.amazon.com/dp/B0857JFRMG?th=1&linkCode=ll2&tag=akivayonatan-20&linkId=868b99a7e0a0cd54370747b7964e145f&language=en_US&gaOptInStatus=true&ref_=as_li_ss_tl" }
     ]
   },
   {
@@ -237,6 +225,19 @@ const CATEGORIES = [
       { label: "Nafshi BiSheelati", note: "Rabbi Yoni Rosensweig & Dr. Shmuel Harris", url: "https://www.amazon.com/Nafshi-BiSheelati-Halakhot-Mental-Health/dp/1592646573?crid=23Z7YDQPXKSVM&dib=eyJ2IjoiMSJ9.uDUo724DUyqY7d385K1qteqNec1ZWuv2JpQt4dK23Ea5Gf_CSeeFlxl6LCxRDA2wLEs2AcQLEYCZmLSmuW53-PLQYXWmMh9vgeiY8K9wnu0G6LHERLZ8HSwA4X7tn7LYcosU1sa4E34Y95LuEWEAcyteg_mtNpHaXtGZ0-rWiZdX-KtTl9-F8_u_XurKSBWeNOqSrtFksfBRw3t3YSsZ0Q.fc-Y6jnCc16pmp6gdTvQKcQxTz44LWiYwPM2ulrTgek&dib_tag=se&keywords=nafsi+rabbi&qid=1796760369&sprefix=nafsi+rabb%2Caps%2C300&sr=8-3&linkCode=ll2&tag=akivayonatan-20&linkId=e80f9af06e06ba62be58922d6b0c6207&language=en_US&gaOptInStatus=true&ref_=as_li_ss_tl" },
       { label: "The Wim Hof Method", note: "Wim Hof", url: "https://www.amazon.com/gp/aw/d/1649630204?psc=1&linkCode=ll2&tag=akivayonatan-20&linkId=4572a5105b9d67c0c1eec83ea643fac6&language=en_US&gaOptInStatus=true&ref_=as_li_ss_tl" },
       { label: "Born to Run", note: "Christopher McDougall", url: "https://www.amazon.com/Born-Run-Hidden-Superathletes-Greatest/dp/0307279189?crid=3V9A0R6RQ7MOL&dib=eyJ2IjoiMSJ9.wAHUfgi9ODEjY7G4DPJWVpqFZq80Ln9l36oXC9V284anXAOTygFlW4X5dlspRQflJuMGqN7LmO1gDOiGOxAvEeErEPmv0g74WYHagK7a9fivsmWQcbbLLn_8b4DIxumD_tK4D_3msEfmk1Fi4k6fNi4P47pJDr5XUj_Iw1RO4YbrOnLU5BCJktrAMbJeeLimISZT-fBKiqKV0fjicI3Dmw.mZ6JRdtsGTQvnA1CCbxFVYtjNU_7WZSniQ4yMKy9PQI&dib_tag=se&keywords=born+to+run&qid=1796760419&s=books&sprefix=born+to+ru%2Cstripbooks%2C331&sr=1-1&linkCode=ll2&tag=akivayonatan-20&linkId=33a5905221354893af93350b56d97d5c&language=en_US&gaOptInStatus=true&ref_=as_li_ss_tl" }
+    ]
+  },
+  {
+    title: "Healthy living",
+    icon: "leaf",
+    items: [
+      { label: "Austin Air HealthMate Plus", note: "Air purifier", url: "https://www.amazon.com/Austin-Air-HealthMate-Purifier-Sandstone/dp/B0H915H7F5?crid=1ZTSDA9YNBXND&dib=eyJ2IjoiMSJ9.EcpBg2fCmE7fN_CbT_ywSTw2n3-JjwSTDdP2C0DH1mI.8aFNxuP-brE906PXPs4tX3cP1NHMV65mHGBjpoQQEy8&dib_tag=se&keywords=healthmate+plus&qid=1796759002&sprefix=healthmate+plu%2Caps%2C447&sr=8-1&linkCode=ll2&tag=akivayonatan-20&linkId=a5068f5ac9f1060a051c6c8ff4fcf0a1&language=en_US&gaOptInStatus=true&ref_=as_li_ss_tl" },
+      { label: "White sage smudge sticks", note: "6 pack · sustainably grown", url: "https://www.amazon.com/dp/B0857JFRMG?th=1&linkCode=ll2&tag=akivayonatan-20&linkId=868b99a7e0a0cd54370747b7964e145f&language=en_US&gaOptInStatus=true&ref_=as_li_ss_tl" },
+      { label: "AquaTru Carafe", note: "Countertop water filter", url: "https://www.amazon.com/Countertop-Contaminants-Exclusive-Technology-Installation/dp/B0C36HFC5Q?dib=eyJ2IjoiMSJ9.lS4W878vmG6sChSwkQU_bfK0e4qI8PR84HnL0R9Z0uk6Tct2f26JpBEIAOyjodmVPEurHnnCSPJvIpDQxM4HPRJGMgR5G4QlUFU8hEXMfsqokiynZHeJASDYyaL57oacFLg2SRlvgFRcn8DM1sZI0r0HbquiVLhgyoG1mDetiFzkvwuubTj2QcvZ6DCyWttb.kU1txAF5mUXaT7ma5vHl1W1IAdHcFXTPlASW3NYS6vI&dib_tag=se&keywords=aquatru%2Bcarafe&qid=1796759480&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9waG9uZV9zZWFyY2hfYXRm&th=1&linkCode=ll2&tag=akivayonatan-20&linkId=8d7f1d1b7fdef3ae62a63c0ad914ce88&language=en_US&gaOptInStatus=true&ref_=as_li_ss_tl" },
+      { label: "Chemex Classic", note: "Pour-over glass coffeemaker", url: "https://www.amazon.com/Chemex-Classic-Pour-over-Glass-Coffeemaker/dp/B0000YWF5E?&linkCode=ll2&tag=akivayonatan-20&linkId=aa3dfe2cd7b36a0912f6d6616767cf29&language=en_US&gaOptInStatus=true&ref_=as_li_ss_tl" },
+      { label: "Bath water filter", note: "For the tub faucet · removes chlorine & fluoride", url: "https://www.amazon.com/dp/B0D3X39378?th=1&linkCode=ll2&tag=akivayonatan-20&linkId=b2f2868da3feb4a4d80b2426772d38da&language=en_US&gaOptInStatus=true&ref_=as_li_ss_tl" },
+      { label: "WholeNaturals castile soap", note: "Unscented, palm-oil free · body, laundry, baby", url: "https://www.amazon.com/dp/B08Y9691J6?th=1&linkCode=ll2&tag=akivayonatan-20&linkId=fd32c2d0fa7f8d0aa1b93c466902c908&language=en_US&gaOptInStatus=true&ref_=as_li_ss_tl" },
+      { label: "Tom's of Maine deodorant", note: "Unscented, aluminum-free", url: "https://www.amazon.com/dp/B0CB1V1X5S?th=1&linkCode=ll2&tag=akivayonatan-20&linkId=d7009a1134c0371f639bf2072e36ce26&language=en_US&gaOptInStatus=true&ref_=as_li_ss_tl" }
     ]
   },
   {
@@ -254,6 +255,7 @@ const CATEGORIES = [
 /* ======================= end of editable block ======================== */
 
 const ICONS = {
+  magen: '<path d="M12 2.8 20.2 17H3.8z"/><path d="M12 21.2 3.8 7h16.4z"/>',
   torah: '<path d="M6 3h12v18H6z"/><path d="M4 3h4v18H4zM16 3h4v18h-4z"/><path d="M10 8h4M10 12h4M10 16h3"/>',
   leaf: '<path d="M5 19c0-8 5-14 15-15-.5 9.5-6 15-14 15"/><path d="M5 19c3-4 6-7 10-9"/>',
   book: '<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19a2 2 0 0 1 2-2h13v4H6a2 2 0 0 1-2-2z"/>',
