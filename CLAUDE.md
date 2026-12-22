@@ -10,7 +10,7 @@ and DNS lives at Cloudflare. Every push to `main` goes live in about a minute.
 All content lives in ONE block at the top of `index.html`, between
 `LINKS — edit this block` and `end of editable block`:
 
-- `PROFILE` — Hebrew name, tagline, location, notice (banner at the top). The English name is the logo:
+- `PROFILE` — tagline, location, notice (banner at the top). The English name is the logo:
   inline SVG in the `<h1>` (source: `img/logo.svg`)
 - `SECTIONS` — headed groups of links. Each link: `{ label, note, url, icon, featured }`
   - `note` is the small italic line under the label (optional)
