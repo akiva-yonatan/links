@@ -36,9 +36,8 @@ Do not touch the CSS or rendering script for routine link changes.
 4. Commit with a plain message describing the change (e.g. "Add Pesach class link") and `git push`.
 5. Tell the user it will be live at https://links.akivayonatan.com within a minute or two.
 
-The profile photo is embedded in the `<img id="photo">` tag as a base64 data URI
-(320px JPEG) so it shows even when the file is opened directly. `img/akiva.jpg`
-(640px) is the social-share image. To change the photo, replace both.
+The main page has no profile photo (removed at the user's request). `img/akiva.jpg` (640px) is still the
+social-share image and the small photo on `products.html`.
 
 Style: earthy and masculine — ink #141210 background, cream #F7F2EA text,
 gold #B8901E / #D4AA44 accents, fire #8B3A1A, earth #6B5B47.
