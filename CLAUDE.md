@@ -37,7 +37,7 @@ Do not touch the CSS or rendering script for routine link changes.
 5. Tell the user it will be live at https://links.akivayonatan.com within a minute or two.
 
 The main page has no profile photo (removed at the user's request). `img/akiva.jpg` (640px) is still the
-social-share image and the small photo on `products.html`.
+social-share image. `products.html` shows the gold Y (`img/favicon.svg`) at the top.
 
 Style: earthy and masculine — ink #141210 background, cream #F7F2EA text,
 gold #B8901E / #D4AA44 accents, fire #8B3A1A, earth #6B5B47.

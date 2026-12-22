@@ -96,11 +96,13 @@ main {
 .back:hover svg { transform: translateX(-3px); }
 header { text-align: center; margin: 18px 0 30px; animation: rise .6s .05s cubic-bezier(.2,.7,.2,1) backwards; }
 .mini {
-  width: 64px; height: 64px; margin: 0 auto 16px;
-  border-radius: 50%; padding: 2px;
-  background: conic-gradient(from 200deg, var(--gold-light), var(--fire-light), var(--earth), var(--gold-light));
+  display: block; width: 68px; height: 68px; margin: 0 auto 16px;
+  border-radius: 16px;
+  border: 1px solid rgba(212,170,68,.45);
+  box-shadow: 0 0 30px -10px rgba(212,170,68,.5);
+  overflow: hidden;
 }
-.mini img { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; border: 2px solid var(--ink); display: block; }
+.mini img { width: 100%; height: 100%; display: block; }
 .kicker { font-size: 12px; letter-spacing: .2em; text-transform: uppercase; color: var(--gold-light); }
 h1 { font-family: "Cormorant Garamond", serif; font-weight: 500; font-size: 40px; line-height: 1.1; margin-top: 6px; }
 .intro { margin-top: 8px; font-style: italic; color: var(--stone); }
@@ -189,7 +191,7 @@ footer .bh { font-family: "Frank Ruhl Libre", serif; letter-spacing: 0; text-tra
   <a class="back" href="./"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Akiva Yonatan</a>
 
   <header>
-    <div class="mini"><img src="img/akiva.jpg" alt="Akiva Yonatan"></div>
+    <a class="mini" href="./" aria-label="Akiva Yonatan, back to the main page"><img src="img/favicon.svg?v=2" alt=""></a>
     <div class="kicker">Things I use and trust</div>
     <h1>My favorite products</h1>
   </header>
